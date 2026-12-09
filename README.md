@@ -1,10 +1,16 @@
 # eco-manufacturing-workload-scheduler
 
-A bounded workload scheduler with deadline, priority, and dependency-aware selection.
+A deterministic production-line scheduler for finite work-center shifts.
 
-## Domain
+## Features
 
-This repository implements manufacturing operations behavior around machines and job records.
+- Schedules active jobs in earliest-due-date, priority, then job-ID order.
+- Assigns each job to its earliest-available eligible active center, with stable center-ID tie-breaking.
+- Prevents shift overrun and reports work that cannot fit as deferred.
+- Reports completion time and minutes late without changing source jobs or centers.
+- Validates IDs, durations, shift windows, and center references before planning.
+
+All time values are caller-provided minutes on one shared timeline; the library does not use a clock or external system.
 
 ## Run
 
@@ -23,8 +29,6 @@ cargo build --all-targets
 
 ## Architecture
 
-- Typed Rust domain model
-- Explicit error types
-- Deterministic selection or integrity logic
-- Unit tests
-- GitHub Actions CI
+See [docs/architecture.md](docs/architecture.md) for scheduling and constraint semantics. A tailored project overview is available at [docs/index.html](docs/index.html).
+
+The standard-library Rust core is deterministic and side-effect free. GitHub Actions validates formatting, lint, tests, and build. A separate Pages workflow can deploy the static `docs/` site when run by the repository owner.

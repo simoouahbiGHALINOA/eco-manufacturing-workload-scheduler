@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Finite-shift manufacturing work-center scheduling in Rust.">
+  <title>Manufacturing Workload Scheduler</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #233149; background: #f2f5fa; }
+    body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+    header, section { background: #fff; border: 1px solid #dce3ee; border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: -.04em; }
+    h2 { margin-top: 0; color: #345b9a; }
+    .eyebrow { color: #4268a4; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+    code { background: #eef2f8; border-radius: 4px; padding: .12rem .35rem; }
+    a { color: #345b9a; }
+    footer { padding: .5rem; color: #5d6d86; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Production operations · Rust</p>
+    <h1>Make every shift count.</h1>
+    <p>Deterministically assign production jobs to eligible work centers while respecting shift windows and promised due times.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Due-aware sequencing</h2>
+      <p>Active jobs sort by earliest due time, highest priority, and stable job ID. Each assignment reports its start, finish, and minutes late.</p>
+    </section>
+    <section>
+      <h2>Line and shift constraints</h2>
+      <p>Jobs run whole on an eligible active center. The scheduler selects the earliest available center, breaks ties by center ID, and defers work that would exceed shift end.</p>
+    </section>
+    <section>
+      <h2>Predictable planning</h2>
+      <p>All times are caller-supplied minutes on one timeline. Validation and checked time arithmetic keep the planning core deterministic and free of external side effects.</p>
+      <p><a href="architecture.md">Read the architecture notes</a> · <a href="../README.md">Project README</a></p>
+    </section>
+  </main>
+  <footer>Reconcile assignments with live work-center state before dispatching production.</footer>
+</body>
+</html>
