@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏭 ⚙️ 📅 ⏱️ 🧰 🥦 🦜 Manufacturing Workload Scheduler
+## 🏭 Manufacturing Workload Scheduler
 
-**About:** Shift-aware manufacturing work-center scheduler with lateness and overflow reporting.
+**About ⚙️:** Shift-aware manufacturing work-center scheduler with lateness 📅 and overflow reporting. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-manufacturing-workload-scheduler/)
+⏱️ **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-manufacturing-workload-scheduler/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦜 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
